@@ -2,6 +2,8 @@ from random import randint
 import random
 
 
+import utils.transport
+import utils.session
 def generate_question():
     num1 = random.randint(1, 10)
     num2 = random.randint(1, 10)
